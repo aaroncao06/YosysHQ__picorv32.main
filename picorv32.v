@@ -2237,7 +2237,7 @@ module picorv32_pcpi_mul #(
 		pcpi_wait_q <= pcpi_wait;
 	end
 
-	reg [63:0] rs1, rs2, rd, rdx;
+	reg [63:1] rs1, rs2, rd, rdx;
 	reg [63:0] next_rs1, next_rs2, this_rs2;
 	reg [63:0] next_rd, next_rdx, next_rdt;
 	reg [6:0] mul_counter;
