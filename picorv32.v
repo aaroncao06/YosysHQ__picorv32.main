@@ -2610,7 +2610,7 @@ module picorv32_axi #(
 );
 	wire        mem_valid;
 	wire [31:0] mem_addr;
-	wire [31:0] mem_wdata;
+	wire [30:0] mem_wdata;
 	wire [ 3:0] mem_wstrb;
 	wire        mem_instr;
 	wire        mem_ready;
